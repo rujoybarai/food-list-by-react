@@ -1,0 +1,27 @@
+#btn{
+    background-color: rgb(56, 222, 103);
+    color: white;
+    float: right;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+
+
+}
+
+#container{
+    width: 400px;
+    
+    border-radius: 10px;
+}
+#foodInput{
+    width: 70%;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-right: 10px;
+    outline: none;
+   margin-top: 5px;
+   margin-bottom: 5px;
+}
