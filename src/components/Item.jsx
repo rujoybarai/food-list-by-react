@@ -1,19 +1,27 @@
-import React from 'react'
+import { useState } from "react";
 
-export default function Item() {
 
-   const foodItems = ['Apple', 'Banana', 'Orange', 'Mango', 'Pineapple', 'Grapes', 'Strawberry', 'Watermelon', 'Peach', 'Cherry'];
+export default function Item({ food }) {
+
+  
+
    const  clickBtn=({item,e})=>{
-    console.log(`Item ${item} purchased`);
+   
     e.target.style.backgroundColor = 'lightgreen';
+    let newActiveBtn=[...activeBtn,item ];
+    setActiveBtn(newActiveBtn);
+
    }
+
+   let [activeBtn, setActiveBtn] =useState([]);
+   
 
   return (
   <>
   <div className="card" style={{width: 18 + "rem"}}>
   <ul className="list-group list-group-flush">
-    {foodItems.map((item) =>
-    <li className="list-group-item" key={item}>{item}
+    {food.map((item) =>
+    <li className={`list-group-item ${activeBtn.includes(item) ? 'active' : ''}`} key={item} >{item}
     <button id='btn'
     onClick={(e) => clickBtn({item,e})}
     
